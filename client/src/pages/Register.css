@@ -1,0 +1,173 @@
+
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  font-family: Arial, sans-serif;
+  background: #f5f8fc;
+}
+
+.register-brand {
+  width: 40%;
+  padding: 45px;
+  background: #102b46;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.register-brand h1 {
+  font-size: 30px;
+  margin: 15px 0 5px;
+}
+
+.register-brand > div:first-child > p {
+  color: #b9c9d9;
+}
+
+.brand-logo {
+  width: 48px;
+  height: 48px;
+  background: #16a6a0;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand-message {
+  max-width: 450px;
+}
+
+.brand-message h2 {
+  font-size: 38px;
+  line-height: 1.2;
+  margin-bottom: 15px;
+}
+
+.brand-message p {
+  color: #c0cedb;
+  line-height: 1.8;
+}
+
+.brand-footer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #c0cedb;
+}
+
+.register-form-section {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 35px 25px;
+}
+
+.register-card {
+  width: 100%;
+  max-width: 450px;
+}
+
+.welcome-label {
+  color: #129c98;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+.register-card h2 {
+  color: #142e49;
+  font-size: 28px;
+  margin: 12px 0 8px;
+}
+
+.register-subtitle {
+  color: #778597;
+  margin-bottom: 20px;
+}
+
+.register-card form label {
+  display: block;
+  color: #263d54;
+  font-size: 14px;
+  font-weight: bold;
+  margin: 13px 0 7px;
+}
+
+.register-card input,
+.register-card select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #dce4ec;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  background: white;
+}
+
+.register-card input:focus,
+.register-card select:focus {
+  border-color: #16a6a0;
+}
+
+.register-button {
+  width: 100%;
+  padding: 14px;
+  background: #129c98;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 22px;
+}
+
+.register-button:hover {
+  background: #0d8581;
+}
+
+.login-link {
+  text-align: center;
+  margin-top: 20px;
+  color: #778597;
+  font-size: 14px;
+}
+
+.login-link a {
+  color: #129c98;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.security-note {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  color: #8492a3;
+  font-size: 12px;
+  margin-top: 22px;
+}
+
+@media (max-width: 768px) {
+  .register-page {
+    flex-direction: column;
+  }
+
+  .register-brand {
+    width: 100%;
+    padding: 30px;
+    gap: 25px;
+  }
+
+  .brand-message h2 {
+    font-size: 30px;
+  }
+
+  .register-form-section {
+    padding: 35px 20px;
+  }
+}
